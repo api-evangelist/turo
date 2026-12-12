@@ -88,21 +88,24 @@ Authentication, trust centre, and vulnerability disclosure.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://turo.com)
+- [Documentation](https://help.turo.com/)
 - [Blog](https://turo.com/blog)
+- [Security](https://turo.com/.well-known/responsible_vulnerability_disclosure_policy.txt)
+- [Terms of service](https://turo.com/us/en/policies/terms)
 - [Privacy policy](https://turo.com/us/en/policies/privacy)
 
 ## API Evangelist rating
 
-**Kin Score 9.2** — minimal · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 10.9** — minimal · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 49.1 |
+| Discoverability | 50.0 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 5.3 |
+| Operational transparency | 14.3 |
 | Developer ergonomics | 7.1 |
-| Access clarity | 10.5 |
+| Access clarity | 12.8 |
 
 **Agent readiness 0.0** — human-only
 
@@ -127,6 +130,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 15.7** — Horizontal (data, software, accessibility, platform)
 
